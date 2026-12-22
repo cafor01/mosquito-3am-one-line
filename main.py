@@ -1,7 +1,7 @@
 from pathlib import Path
 import os
 
-LINE = "At 3:07 a.m., by the ironing board, I bit your ankle; your sock called the labor board."
+LINE = "At 3:07 a.m., on the bathroom scale, I bit your toe; it logged me as water weight."
 
 
 def main():
